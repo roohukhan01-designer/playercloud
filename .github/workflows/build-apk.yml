@@ -29,6 +29,11 @@ jobs:
       - name: Install Capacitor dependencies
         run: npm install
 
+      - name: Prepare web assets
+        run: |
+          mkdir -p www
+          cp index.html www/index.html
+
       - name: Create Android project
         run: npx cap add android
 
